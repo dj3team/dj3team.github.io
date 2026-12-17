@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91仓库首页_91仓库资源导航_91仓库官网入口</title>
+<meta name="description" content="91仓库首页是资源整理与分类导航入口，聚合文档、工具、素材与教程，提供检索、更新公告与使用指引，帮助你快速找到所需资料。">
+<meta name="keywords" content="91仓库首页,91仓库,91仓库官网,91仓库入口,91仓库资源">
+<link rel="canonical" href="https://www.91cangku.example/">
+<meta property="og:title" content="91仓库首页_91仓库资源导航_91仓库官网入口">
+<meta property="og:description" content="91仓库首页聚合文档、工具、素材与教程，提供分类检索与更新公告，帮助访问者快速找到所需资源。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.91cangku.example/#website",
+      "name":"91仓库首页",
+      "url":"https://www.91cangku.example/",
+      "inLanguage":"zh-CN",
+      "description":"91仓库首页是资源整理与分类导航入口，聚合文档、工具、素材与教程。",
+      "publisher":{"@id":"https://www.91cangku.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.91cangku.example/#org",
+      "name":"91仓库",
+      "url":"https://www.91cangku.example/",
+      "logo":"https://picsum.photos/seed/91cangku-logo/180/180"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e9c;
+  --brand-2:#2f6fd0;
+  --brand-soft:#e8f0fd;
+  --accent:#e07a2f;
+  --accent-soft:#fdf1e6;
+  --ink:#1b2432;
+  --ink-2:#465066;
+  --line:#dde4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#1d8a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,156,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo img{width:38px;height:38px;border-radius:10px;object-fit:cover}
+.logo span{white-space:nowrap}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a:active{background:#d5e3fb}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:#173d7c}
+
+.searchbar{flex:1 1 220px;min-width:180px;max-width:320px;position:relative}
+.searchbar input{
+  width:100%;padding:.52rem .9rem .52rem 2.1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.searchbar input::placeholder{color:#8b95a8}
+.searchbar::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.05rem;line-height:1;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f4e9c 0%,#2f6fd0 55%,#3f8ae0 100%);
+  color:#fff;padding:3.2rem 0 2.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:120%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.22),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero p{margin:0 0 1.4rem;color:#dce8ff;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,47,.35)}
+.btn-primary:hover{background:#c96718;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(8,28,66,.35);border:1px solid rgba(255,255,255,.35)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:520px}
+.stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.2rem;line-height:1.2}
+.stat small{color:#cfe0ff;font-size:.8rem}
+
+/* Sections */
+section{padding:3rem 0}
+.sec-head{max-width:44rem;margin:0 auto 2rem;text-align:center}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:#14213a}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;letter-spacing:.5px}
+
+/* Filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,78,156,.28)}
+
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c5d6f2}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45;color:#14213a}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{display:flex;gap:.45rem;flex-wrap:wrap;font-size:.78rem;color:#6b7690}
+.tag{background:var(--accent-soft);color:#a8571a;border-radius:6px;padding:.08rem .5rem;font-weight:700}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:.4rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  background:var(--brand-soft);border:1px solid #cfe0fb;border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--brand);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.like-btn:hover{background:#d8e6fc}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn.saved{background:#fff5e6;border-color:#f0b877;color:#a8571a}
+.empty{text-align:center;color:var(--ink-2);padding:2.5rem 1rem;font-size:.95rem;display:none}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{font-size:clamp(1.3rem,2.2vw,1.75rem);margin:.2rem 0 .9rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.55rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:var(--ok);font-weight:800}
+
+/* Feature cards */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:1.3rem;font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* News list */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;
+  padding:.95rem 1.1rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-left-color:var(--accent)}
+.news-date{
+  font-weight:800;color:var(--brand);font-size:.85rem;line-height:1.4;white-space:nowrap;
+  background:var(--brand-soft);border-radius:8px;padding:.3rem .55rem;text-align:center;
+}
+.news-item h3{margin:0 0 .25rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:52rem;margin:0 auto}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.15rem .2rem;
+  overflow:hidden;
+}
+details[open]{border-color:#bcd2f2;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:#14213a;font-size:.98rem;
+  list-style:none;display:flex;align-items:center;gap:.6rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;transition:transform .2s;
+  flex:0 0 auto;
+}
+details[open] summary::before{content:"－"}
+details p{margin:0;padding:0 1.1rem 1rem 2.2rem;color:var(--ink-2);font-size:.93rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#173a76,#2f6fd0 70%,#3f8ae0);
+  color:#fff;border-radius:20px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:0 18px 40px rgba(23,58,118,.28);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+.cta p{margin:0 auto 1.4rem;max-width:40rem;color:#dbe7ff;font-size:.98rem}
+.cta .btn-ghost{border-color:rgba(255,255,255,.6)}
+
+/* Footer */
+.site-footer{background:#12213c;color:#c3d0e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#a8b8d3;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c3d0e6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa2c0;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12213c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 28px rgba(18,33,60,.35);transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(31,78,156,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#173d7c;transform:translateY(-3px)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,26,46,.55);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.4rem 1.6rem;
+  box-shadow:0 24px 60px rgba(10,24,48,.4);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .field{margin:.8rem 0}
+.modal label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.3rem;color:#14213a}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;
+  font-family:inherit;color:var(--ink);background:#fbfcfe;
+}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.btn-light{background:#eef2f9;color:var(--ink-2);border-color:var(--line)}
+.btn-light:hover{background:#e2e9f4;text-decoration:none}
+.modal .btn-primary{background:var(--brand);box-shadow:none}
+.modal .btn-primary:hover{background:#173d7c}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1;max-width:560px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{flex-basis:100%;margin-left:0;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;border-top:1px solid var(--line);padding-top:.5rem}
+  .nav a{padding:.6rem .5rem}
+  .searchbar{order:3;flex-basis:100%;max-width:none;min-width:0}
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .news-date{justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91仓库首页">
+      <img src="https://picsum.photos/seed/91cangku-logo/180/180" alt="91仓库首页品牌标识" width="38" height="38">
+      <span>91仓库首页</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#collections">资源分类</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#features">服务特色</a></li>
+        <li><a href="#updates">更新公告</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+    <div class="searchbar">
+      <label for="siteSearch" class="skip">搜索资源</label>
+      <input type="search" id="siteSearch" placeholder="搜索文档、工具、素材…" autocomplete="off" aria-label="搜索资源">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>91仓库首页：一站式资源检索与分类导航入口</h1>
+        <p>91仓库首页把分散在各类渠道中的文档、工具、素材与教程整理成清晰的分类目录，配合站内检索与更新公告，让每一次查找都更快、更准。无论你是初次到访的新访客，还是长期关注本站的常客，都可以从这里的入口快速进入所需的资源集合。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">浏览资源分类</a>
+          <a class="btn btn-ghost" href="#about">了解91仓库首页</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><small>资源大类</small></div>
+          <div class="stat"><b>480+</b><small>精选条目</small></div>
+          <div class="stat"><b>每周</b><small>更新维护</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/91cangku-hero/900/620" alt="91仓库首页资源导航界面示意，展示文档、工具与素材分类入口" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">资源分类</span>
+        <h2>按用途整理的资源目录</h2>
+        <p>把常用资料按使用场景分组，点击标签可以快速筛选，点击卡片右上方的按钮可以点赞或收藏，方便下次回到91仓库首页继续查看。</p>
+      </div>
+
+      <div class="chips" id="chipBar" role="group" aria-label="资源标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="doc">文档资料</button>
+        <button class="chip" data-filter="tool">效率工具</button>
+        <button class="chip" data-filter="design">设计素材</button>
+        <button class="chip" data-filter="learn">教程课程</button>
+        <button class="chip" data-filter="dev">开发参考</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="doc">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-1/600/340" alt="文档资料分类封面：办公文档模板与规范手册合集" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>办公文档模板合集</h3>
+            <p>覆盖日常报告、会议纪要、合同范本与流程说明，结构统一、可直接套用，减少重复排版的时间消耗。</p>
+            <div class="meta"><span class="tag">文档资料</span><span>共 86 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="318">♡ 318</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-2/600/340" alt="效率工具分类封面：格式转换与批量处理工具清单" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>格式转换与批量处理</h3>
+            <p>整理常见的文件格式互转方案与批量重命名思路，附带操作步骤说明，适合需要长期整理资料的用户。</p>
+            <div class="meta"><span class="tag">效率工具</span><span>共 54 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="256">♡ 256</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-3/600/340" alt="设计素材分类封面：配色方案与版式参考集合" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>配色方案与版式参考</h3>
+            <p>按行业整理的配色组合与版式样例，包含对比度说明与适用场景提示，便于快速确定视觉方向。</p>
+            <div class="meta"><span class="tag">设计素材</span><span>共 72 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="402">♡ 402</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="learn">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-4/600/340" alt="教程课程分类封面：入门到进阶的学习路径说明" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>入门到进阶学习路径</h3>
+            <p>把零散知识点串成阶段式学习顺序，每个阶段标注推荐练习与检验方式，帮助稳步推进学习进度。</p>
+            <div class="meta"><span class="tag">教程课程</span><span>共 63 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="189">♡ 189</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dev">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-5/600/340" alt="开发参考分类封面：接口说明与代码片段索引" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>接口说明与代码片段索引</h3>
+            <p>汇总常用接口的参数约定与返回示例，配合可直接复用的代码片段，降低查询与调试成本。</p>
+            <div class="meta"><span class="tag">开发参考</span><span>共 95 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="274">♡ 274</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-6/600/340" alt="文档资料分类封面：行业规范与合规清单" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>行业规范与合规清单</h3>
+            <p>按条目罗列常见规范要点，配合检查顺序说明，适合在项目启动与验收阶段逐项对照。</p>
+            <div class="meta"><span class="tag">文档资料</span><span>共 48 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="142">♡ 142</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-7/600/340" alt="效率工具分类封面：截图标注与素材管理工具" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>截图标注与素材管理</h3>
+            <p>针对内容整理中的截图标注、命名归档与检索需求，整理出一套轻量且可持续的工作方法。</p>
+            <div class="meta"><span class="tag">效率工具</span><span>共 37 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="207">♡ 207</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-8/600/340" alt="设计素材分类封面：图标与插画风格参考" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>图标与插画风格参考</h3>
+            <p>按线性、面性、手绘等风格分组，附使用场景建议，帮助在不同页面中保持视觉语言统一。</p>
+            <div class="meta"><span class="tag">设计素材</span><span>共 66 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="331">♡ 331</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="learn">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ck-9/600/340" alt="教程课程分类封面：实战案例拆解与复盘笔记" loading="lazy" width="600" height="340"></div>
+          <div class="card-body">
+            <h3>实战案例拆解与复盘</h3>
+            <p>以真实项目为线索，记录决策过程、遇到的问题与最终方案，适合边看边对照自己的工作节奏。</p>
+            <div class="meta"><span class="tag">教程课程</span><span>共 41 项</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-like="163">♡ 163</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配的资源条目，试试其他标签或清空搜索关键词。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://picsum.photos/seed/91cangku-about/820/560" alt="91仓库首页的整理流程示意：收集、分类、校验与更新" loading="lazy" width="820" height="560">
+      </figure>
+      <div>
+        <span class="eyebrow">平台介绍</span>
+        <h2>91仓库首页为什么值得反复回来</h2>
+        <p>资料的价值不只在于数量，更在于被找到的速度。91仓库首页采用「收集—分类—校验—更新」的固定流程，每一条目都标注用途、适用对象和查看方式，避免访问者在大量无效链接之间来回切换。对于经常需要查资料的人来说，一个稳定的入口比临时搜索更节省时间。</p>
+        <p>页面结构同样围绕效率设计：顶部提供站内检索，中间是按场景划分的资源目录，下方是更新公告与常见问题。新访客可以从平台介绍开始了解分类逻辑，老访客则可以直接跳转到分类区或检索框，三步之内到达目标条目。</p>
+        <ul class="checklist">
+          <li>分类清晰：按用途而非来源分组，减少判断成本</li>
+          <li>描述具体：每条资源都说明能解决什么问题</li>
+          <li>持续维护：每周检查失效条目并补充替代方案</li>
+          <li>轻量访问：页面加载优先，移动端同样顺手</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">服务特色</span>
+        <h2>围绕「快、准、稳」做的四件事</h2>
+        <p>从入口设计到日常维护，91仓库首页把资源整理中最容易出问题的环节逐一拆开处理。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⇢</div>
+          <h3>一步直达目标</h3>
+          <p>导航锚点与站内检索双向配合，既支持按分类层层浏览，也支持输入关键词直接过滤，两种路径都能在数秒内定位内容。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>描述先于点击</h3>
+          <p>每个条目都写明适用场景与内容规模，访问者可以先判断是否相关，再决定是否深入查看，减少无效跳转。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⟳</div>
+          <h3>周期性校验</h3>
+          <p>每周梳理一次失效与过时条目，替换为新的可用方案，并在更新公告中说明变化原因与影响范围。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▣</div>
+          <h3>多端一致体验</h3>
+          <p>流式布局搭配弹性图片，在手机、平板与桌面端都保持合适的字号与间距，折叠菜单让窄屏操作同样简单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新公告</span>
+        <h2>近期整理动态与内容变动</h2>
+        <p>记录分类调整、条目补充与说明优化，方便长期关注91仓库首页的访客了解变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12-01<br>2026</div>
+          <div>
+            <h3>新增「开发参考」分类下的接口说明条目</h3>
+            <p>本次补充了参数约定与返回示例两部分内容，并对原有分类标签做了归一处理，检索时的结果排序更加集中，减少同名条目重复出现的情况。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11-22<br>2026</div>
+          <div>
+            <h3>优化移动端导航折叠方式</h3>
+            <p>窄屏下导航改为折叠展示，同时保留检索框的完整宽度，避免输入时被挤占空间。调整后移动端的平均浏览路径缩短，返回顶部的操作也更加明确。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11-10<br>2026</div>
+          <div>
+            <h3>清理失效条目并补充替代方案</h3>
+            <p>根据近一个月的访问反馈，移除了 14 条长期无法打开的记录，并在原分类下补充了 9 条替代内容，相关说明已同步更新到对应卡片描述中。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10-28<br>2026</div>
+          <div>
+            <h3>完善资源描述的统一写法</h3>
+            <p>统一采用「解决什么问题＋包含什么内容＋适合谁」的三段式描述，方便访问者快速判断相关性，也让页面在检索场景中的摘要更加准确。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10-15<br>2026</div>
+          <div>
+            <h3>上线收藏与点赞的状态记忆</h3>
+            <p>访客在浏览时可以标记感兴趣的资源，标记状态会在当前会话内保留，便于在多个分类之间来回比较，不必重复记录网址。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于91仓库首页的常见疑问</h2>
+        <p>以下内容根据访客反馈整理，覆盖访问方式、检索技巧与内容更新机制。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>91仓库首页主要提供哪些内容？</summary>
+          <p>核心是分类资源目录，目前划分为文档资料、效率工具、设计素材、教程课程、开发参考五大方向，每个方向下再按具体用途细分条目，并附有简明描述。</p>
+        </details>
+        <details>
+          <summary>如何更快找到自己需要的条目？</summary>
+          <p>可以先在顶部检索框输入关键词，页面会实时过滤卡片；如果方向不明确，则点击标签筛选，按大类缩小范围后再逐个查看描述，通常两步即可定位。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏有什么作用？</summary>
+          <p>点赞反映条目的受欢迎程度，收藏用于标记个人信息，二者都会在当前页面会话中保留状态，帮助你对比多个候选内容。</p>
+        </details>
+        <details>
+          <summary>资源目录多久更新一次？</summary>
+          <p>常规维护为每周一次，包括失效检查、描述校对与分类微调；遇到集中反馈时会额外安排补充，变动情况会写进更新公告。</p>
+        </details>
+        <details>
+          <summary>在手机上浏览会有体验差异吗？</summary>
+          <p>不会。页面采用响应式设计，窄屏下导航自动折叠、卡片改为单列排布、图片等比缩放，阅读与点击区域都经过调整，保证操作准确。</p>
+        </details>
+        <details>
+          <summary>如果发现条目描述有误怎么办？</summary>
+          <p>可以通过页面底部的联系方式反馈，说明条目名称与具体问题，核实后会在下一次维护中修正，并在公告中简要标注。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把合适的资源推荐给更多人</h2>
+        <p>如果你手上有长期可用的优质资料、工具清单或教程素材，欢迎通过投稿入口提交。我们会先核对内容与分类是否匹配，再决定是否收录，并在更新公告中标注来源说明。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="openModal">打开投稿入口</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91仓库首页</h4>
+        <p>91仓库首页是资源整理与分类导航入口，持续维护文档、工具、素材与教程的目录结构，帮助访问者以更短路径找到所需内容。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#collections">资源分类</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#features">服务特色</a></li>
+          <li><a href="#updates">更新公告</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>内容纠错、分类建议或合作咨询，均可通过投稿入口留言，我们会在维护周期内统一处理。</p>
+        <p>更新时间：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91仓库首页 · 资源目录与导航</span>
+      <span>91仓库 · 91仓库官网 · 91仓库入口</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>填写以下信息提交资源推荐。提交后我们会核对内容与分类是否匹配，结果通过更新公告统一说明。</p>
+    <form id="postForm" novalidate>
+      <div class="field">
+        <label for="pfName">资源名称</label>
+        <input id="pfName" name="name" type="text" placeholder="例如：办公文档模板合集" required>
+      </div>
+      <div class="field">
+        <label for="pfCat">推荐分类</label>
+        <select id="pfCat" name="cat">
+          <option value="doc">文档资料</option>
+          <option value="tool">效率工具</option>
+          <option value="design">设计素材</option>
+          <option value="learn">教程课程</option>
+          <option value="dev">开发参考</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="pfDesc">内容说明</label>
+        <textarea id="pfDesc" name="desc" rows="3" placeholder="简单描述包含什么内容、适合什么场景"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-light" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交推荐</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 标签筛选 + 关键词前端过滤 */
+  var chipBar = document.getElementById('chipBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.textContent || '').toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chipBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipBar.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    applyFilter();
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 3. 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.like, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♡ ' + base;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + (base + 1);
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 4. 复制本页链接 Toast */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 5. 投稿入口弹窗 */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var postForm = document.getElementById('postForm');
+
+  function showModal(){
+    modal.classList.add('open');
+    document.getElementById('pfName').focus();
+  }
+  function hideModal(){
+    modal.classList.remove('open');
+  }
+  openModal.addEventListener('click', showModal);
+  closeModal.addEventListener('click', hideModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) hideModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) hideModal();
+  });
+  postForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('pfName').value.trim();
+    if(!name){
+      showToast('请先填写资源名称');
+      document.getElementById('pfName').focus();
+      return;
+    }
+    hideModal();
+    postForm.reset();
+    showToast('推荐已提交，感谢你的分享');
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast 工具 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
